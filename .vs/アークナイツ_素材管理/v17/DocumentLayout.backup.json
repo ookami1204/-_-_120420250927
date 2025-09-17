@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\ui.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\ui.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\calc.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\css\\icons.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:css\\icons.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\inedx.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:inedx.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\data.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\data.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\state.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\state.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\storage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:js\\storage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "icons.css",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\css\\icons.css",
+              "RelativeDocumentMoniker": "css\\icons.css",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\css\\icons.css",
+              "RelativeToolTip": "css\\icons.css",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-29T19:03:22.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "inedx.html",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\inedx.html",
+              "RelativeDocumentMoniker": "inedx.html",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\inedx.html",
+              "RelativeToolTip": "inedx.html",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-29T17:42:59.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ui.js",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\ui.js",
+              "RelativeDocumentMoniker": "js\\ui.js",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\ui.js",
+              "RelativeToolTip": "js\\ui.js",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAYwAIBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T17:42:57.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "storage.js",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\storage.js",
+              "RelativeDocumentMoniker": "js\\storage.js",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\storage.js",
+              "RelativeToolTip": "js\\storage.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T17:42:56.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "state.js",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\state.js",
+              "RelativeDocumentMoniker": "js\\state.js",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\state.js",
+              "RelativeToolTip": "js\\state.js",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAiwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T17:42:56.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\main.js",
+              "RelativeDocumentMoniker": "js\\main.js",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\main.js",
+              "RelativeToolTip": "js\\main.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T17:42:55.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "data.js",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\data.js",
+              "RelativeDocumentMoniker": "js\\data.js",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\data.js",
+              "RelativeToolTip": "js\\data.js",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAnwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T17:42:54.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "calc.js",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\calc.js",
+              "RelativeDocumentMoniker": "js\\calc.js",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\js\\calc.js",
+              "RelativeToolTip": "js\\calc.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-29T17:42:53.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\css\\style.css",
+              "RelativeDocumentMoniker": "css\\style.css",
+              "ToolTip": "C:\\Users\\coroc\\Desktop\\\u30A2\u30FC\u30AF\u30CA\u30A4\u30C4_\u7D20\u6750\u7BA1\u7406\\css\\style.css",
+              "RelativeToolTip": "css\\style.css",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAgwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-29T17:42:51.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

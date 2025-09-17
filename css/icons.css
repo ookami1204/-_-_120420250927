@@ -1,0 +1,83 @@
+﻿/* テーブルのセルは上寄せ */
+#tbody td {
+    vertical-align: top;
+}
+
+/* 素材一覧：アイコン＋テキスト横並び */
+.item-header {
+    display: flex;
+    align-items: center; /* アイコンとテキストを縦中央揃え */
+    gap: 12px; /* 画像と文字の間隔を広めに */
+    line-height: 1.4;
+    min-height: 3.2em; /* アイコン高さ基準で最低高さ確保 */
+}
+
+    /* アイコンを大きめに */
+    .item-header img.icon {
+        max-height: 3.2em !important; /* ← 2.8em よりさらに大きめ */
+        width: auto !important;
+        height: auto !important;
+        object-fit: contain !important;
+        flex-shrink: 0;
+        display: block;
+    }
+
+    /* テキスト側を縦並びにして中央寄せ */
+    .item-header .item-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center; /* アイコンの中央に縦位置を合わせる */
+    }
+
+.item-name {
+    font-weight: 600;
+}
+
+/* セクション見出し */
+th.section {
+    text-align: left;
+    background: #f3f4f6;
+    padding: 6px 8px;
+    font-weight: 600;
+    border-top: 2px solid #9ca3af;
+}
+
+/* =============================== */
+/* 不足の分解内訳（アイコン付き表示） */
+/* =============================== */
+.break-wrapper {
+    display: grid;
+    gap: 6px;
+}
+
+.break-title {
+    font-weight: 600;
+}
+
+.break-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 6px 12px;
+}
+
+.break-item {
+    display: flex;
+    align-items: center; /* アイコンとテキストを中央揃え */
+    gap: 12px;
+    line-height: 1.4;
+    min-height: 3.2em;
+    font-size: inherit;
+}
+
+    .break-item img.icon {
+        max-height: 3.2em !important;
+        width: auto !important;
+        height: auto !important;
+        object-fit: contain !important;
+        flex-shrink: 0;
+        display: block;
+    }
+
+.break-name {
+    font-weight: 600;
+}

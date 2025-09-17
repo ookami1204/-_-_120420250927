@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>アークナイツ素材メモ</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/icons.css">
+</head>
+<body>
+    <h1>アークナイツ素材メモ</h1>
+
+    <div class="toolbar">
+        <input id="q" type="text" placeholder="素材名で検索…">
+        <button id="clearFilter">検索クリア</button>
+        <button id="resetAll">保存データを初期化</button>
+    </div>
+
+    <div>📦 不足の分解内訳</div>
+    <div id="breakdown" class="mono small muted">何も選択されていません。</div>
+
+    <table id="tbl">
+        <thead>
+            <tr>
+                <th>素材</th>
+                <th>必要</th>
+                <th>所持</th>
+                <th>不足</th>
+                <!-- ↓ 文言を「1生成あたり」に変更 -->
+                <th>分解（1生成あたり）</th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+
+    <details>
+        <summary>🛠️ 素材を追加（カスタム）</summary>
+        <div class="row">
+            <input id="newName" type="text" placeholder="素材名">
+            <input id="newRecipe" type="text" placeholder="レシピ例: 初級源岩*2, 破損装置*1">
+            <button id="addItem">追加</button>
+        </div>
+        <div class="small muted">※ レシピは「素材名*個数」をカンマ区切り。空なら基底素材。</div>
+    </details>
+
+    <!-- 読み込み順はそのまま -->
+    <script src="./js/data.js"></script>
+    <script src="./js/storage.js"></script>
+    <script src="./js/calc.js"></script>
+    <script src="./js/state.js"></script>
+    <script src="./js/ui.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
